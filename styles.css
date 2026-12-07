@@ -319,7 +319,7 @@ button.row:active{background:rgba(34,34,34,.1)}
 .slider::-moz-range-thumb{width:4px;height:44px;border:0;border-radius:2px;background:var(--ink);box-shadow:0 0 0 5px var(--surf)}
 .slider:focus{outline:none}
 .seg.four button{padding:10px 14px}
-@media (max-width:760px){.seg.four{display:grid;grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.seg.four{display:grid;grid-template-columns:1fr 1fr;border-radius:26px}.seg.four button{padding:11px 4px;white-space:nowrap;border-radius:22px}.seg.four button:last-child:nth-child(odd){grid-column:1/-1}}
 
 .row.lv .h{font-weight:400}
 .row.lv .v{font-size:14px;flex:none}
