@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff">
+<title>Klevo Black · прототип</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="page">
+
+<div class="lang seg"><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+
+<header class="sec hero" id="proto">
+  <div class="hero-txt">
+    <div class="kicker" data-i18n="k1"></div>
+    <h1>Klevo Black</h1>
+    <p class="lead" data-i18n="lead1"></p>
+    <div class="state">
+      <div class="state-lbl" data-i18n="stateLbl"></div>
+      <div class="seg four" id="switch"></div>
+      <p class="hint" data-i18n="hint"></p>
+    </div>
+    <button class="btn fill open-app" data-open data-i18n="open"></button>
+  </div>
+  <div id="stage">
+    <div id="phone">
+      <div class="status"><span>9:41</span><i class="st-icons"><b></b><b></b><b></b><b></b><u></u></i></div>
+      <div id="stack"></div>
+      <div id="overlay"></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="tz">
+  <div class="kicker" data-i18n="k4"></div>
+  <h2 data-i18n="h4"></h2>
+  <ol id="spec"></ol>
+</section>
+
+<section class="sec" id="flow">
+  <div class="kicker" data-i18n="k3"></div>
+  <h2 data-i18n="h3"></h2>
+  <p class="lead" data-i18n="lead3"></p>
+  <div class="board-wrap">
+    <div id="board"><div id="world"></div></div>
+    <div class="board-tabs seg"><button data-btab="reg" data-i18n="tabR"></button><button data-btab="wallet" data-i18n="tabW"></button><button data-btab="credit" data-i18n="tabC"></button></div>
+    <div class="board-ctl">
+      <button data-board="out" aria-label="Меньше">−</button>
+      <button data-board="in" aria-label="Больше">+</button>
+      <button data-board="fit" data-i18n="fit"></button>
+      <button data-board="full" class="b-full"></button>
+    </div>
+    <p class="board-hint" data-i18n="bhint"></p>
+    <button class="board-open" data-board="full" data-i18n="bopen"></button>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
