@@ -69,7 +69,7 @@ const SPEC = [
     B('Только по приглашениям. У нас есть список email, которым она открыта.', 'By invitation only. We keep a list of emails that are allowed in.'),
     B('Человек вводит email — мы проверяем список.', 'The user enters an email — we check the list.'),
     B('Есть в списке — регистрируем: код из письма, аккаунт личный или корпоративный.', 'On the list — we sign them up: code from the email, personal or corporate account.'),
-    B('Нет в списке — экран «Регистрация по инвайтам. Хотите инвайт — свяжитесь с нами». Кнопка «Связаться» открывает письмо.', 'Not on the list — a screen “Sign-up is by invitation. Want an invite — contact us”. The “Contact” button opens an email.')]],
+    B('Нет в списке — экран «Регистрация по инвайтам. Хотите инвайт — свяжитесь с нами». Кнопка «Связаться» открывает приложение «Почта».', 'Not on the list — a screen “Sign-up is by invitation. Want an invite — contact us”. The “Contact” button opens the Mail app.')]],
   [B('KYC', 'KYC'), [
     B('Сразу после регистрации предлагаем пройти KYC: без него кошелёк закрыт.', 'Right after sign-up we offer KYC: the wallet is locked without it.'),
     B('Можно пропустить — попадаешь в кошелёк с закрытыми функциями.', 'It can be skipped — you land in the wallet with functions locked.'),
@@ -79,10 +79,10 @@ const SPEC = [
     B('Общий баланс = карта + текущий счёт + кредит.', 'Total balance = card + current account + credit.'),
     B('Крипта — отдельно.', 'Crypto is shown separately.'),
     B('Крипта либо свободна, и её можно вывести, либо лежит в залоге под кредит.', 'Crypto is either free and can be withdrawn, or locked as collateral for the credit.'),
-    B('Из залога вывести нельзя — сначала надо погасить кредит.', 'Collateral cannot be withdrawn — the credit has to be repaid first.')]],
+    B('Из залога вывести можно после погашения кредита.', 'Collateral can be withdrawn after the credit is repaid.')]],
   [B('Пополнение и вывод', 'Top-up and withdrawal'), [
-    B('Деньги — с личного банковского счёта. Сначала проверяем, что счёт твой: отправляем небольшую сумму, ты вводишь её в приложении.', 'Money — from a personal bank account. First we check the account is yours: we send a small amount and you enter it in the app.'),
-    B('Вывести деньги можно только на этот же счёт.', 'Money can be withdrawn only to that same account.'),
+    B('Фиат — с личного счёта в австралийском банке. Сначала проверяем, что счёт твой: отправляем небольшую сумму, ты вводишь её в приложении.', 'Fiat — from a personal account at an Australian bank. First we check the account is yours: we send a small amount and you enter it in the app.'),
+    B('Вывести фиат можно только на этот же счёт.', 'Fiat can be withdrawn only to that same account.'),
     B('Крипта — через Bybit Pay или прямым переводом.', 'Crypto — via Bybit Pay or a direct transfer.'),
     B('К каждой монете привязан один кошелёк: пополнять и выводить можно только с него и на него.', 'Each coin has one linked wallet: top-ups and withdrawals go only from it and to it.'),
     B('Кошелёк можно привязать заново — например, если старый скомпрометирован.', 'The wallet can be re-linked — for example, if the old one is compromised.')]],
